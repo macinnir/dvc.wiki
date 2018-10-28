@@ -1,0 +1,1 @@
+A schema is represented via a single JSON file.
