@@ -1,8 +1,10 @@
 [Home](https://github.com/macinnir/dvc/wiki/Usage)  
-
-[Usage](https://github.com/macinnir/dvc/wiki/Usage)  
+[Configuration](https://github.com/macinnir/dvc/wiki/Configuration)  
+[Commands](https://github.com/macinnir/dvc/wiki/CLI-Commands)  
+[Schemas](https://github.com/macinnir/dvc/wiki/Schemas)  
+[Code Generation](https://github.com/macinnir/wiki/Code-Generation)  
+[Roadmap](https://github.com/macinnir/dvc/wiki/Roadmap)  
 
 * [Schema Representation & Versioning](https://github.com/macinnir/dvc/wiki/Usage)
 * [Schema Comparison & Deployment](https://github.com/macinnir/dvc/wiki/Usage)
 * [Code Generation](https://github.com/macinnir/dvc/wiki/Code-Generation) 
-[Roadmap](https://github.com/macinnir/dvc/wiki/Roadmap)  
