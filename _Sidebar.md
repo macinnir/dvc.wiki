@@ -1,6 +1,6 @@
 [Home](https://github.com/macinnir/dvc/wiki/Usage)  
 [Configuration](https://github.com/macinnir/dvc/wiki/Configuration)  
-[Commands](https://github.com/macinnir/dvc/wiki/CLI-Commands)  
+[Commands](https://github.com/macinnir/dvc/wiki/Commands)  
 [Schemas](https://github.com/macinnir/dvc/wiki/Schemas)  
 [Code Generation](https://github.com/macinnir/wiki/Code-Generation)  
 [Roadmap](https://github.com/macinnir/dvc/wiki/Roadmap)  
