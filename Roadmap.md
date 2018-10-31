@@ -2,8 +2,9 @@
 
 - Possible swapping of ORM: https://tour.upper.io/queries/01
 
-- Cache: Redis
+- Redis Cache
     - Formal way to define cache keys (indexes by which records can be looked up) 
+    - Look into RediGo: https://golangme.com/blog/how-to-use-redis-with-golang/
 
 - Sub-Collections 
     - Formal way to define parent/child relationships with domain models 
