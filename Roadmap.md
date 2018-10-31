@@ -14,3 +14,5 @@
 - Templates: 
     - https://astaxie.gitbooks.io/build-web-application-with-golang/en/07.4.html
     - https://golang.org/pkg/text/template/
+
+- Go Report Card: https://goreportcard.com/
